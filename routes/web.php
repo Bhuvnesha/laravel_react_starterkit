@@ -10,3 +10,5 @@ Route::get('/', function () {
 Route::get('/test', function () {
     return Inertia::render('components/test');
 })->name('test');
+
+Route::resource('tasks', App\Http\Controllers\TaskController::class);
